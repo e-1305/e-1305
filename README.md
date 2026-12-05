@@ -21,7 +21,7 @@ An answer from the law, with the page it came from. Or no answer at all.<br>
 <sub>Python · LangChain · Chroma · Streamlit</sub>
 
 **[mindly](https://github.com/e-1305/mindly)**<br>
-The weather of a team, never of one person. Enforced in code, not in a policy.<br>
+Four questions, thirty seconds. How a team is really doing, before it shows.<br>
 <sub>React · TypeScript · AWS Lambda · DynamoDB · Bedrock</sub>
 
 **[Supply Chain Optimization](https://github.com/e-1305/Supply-Chain-Optimization)**<br>
