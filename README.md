@@ -4,32 +4,32 @@
 
 Moroccan. Computer scientist. Building in Paris.
 
-Product at a bank by day, information systems at the Sorbonne by season.
-The rest of the time, this: small, sharp things that fix one real problem.
+Product at a bank by day, information systems at the Sorbonne by season.<br>
+The rest of the time, this: small, sharp things that fix one real problem.<br>
 I only ship what I'd sign.
 
 <br>
 
 ### built
 
-**[CRYPT](https://github.com/e-1305/Crypt)**
-95% of dependency alerts are noise. This keeps the ones that bite, opens one fix, and waits for a human to merge.
+**[CRYPT](https://github.com/e-1305/Crypt)**<br>
+95% of dependency alerts are noise. This keeps the ones that bite, opens one fix, and waits for a human to merge.<br>
 <sub>TypeScript · Node · Z-machine · Kiro · GitHub Actions · [live](https://e-1305.github.io/Crypt/) · [npm](https://www.npmjs.com/package/@e-1305/crypt)</sub>
 
-**[Moroccan Legal Assistant](https://github.com/e-1305/Moroccan-Legal-Assistant---RAG-LLM)**
-An answer from the law, with the page it came from. Or no answer at all.
+**[Moroccan Legal Assistant](https://github.com/e-1305/moroccan-legal-assistant)**<br>
+An answer from the law, with the page it came from. Or no answer at all.<br>
 <sub>Python · LangChain · Chroma · Streamlit</sub>
 
-**[mindly](https://github.com/e-1305/mindly)**
-The weather of a team, never of one person. Enforced in code, not in a policy.
+**[mindly](https://github.com/e-1305/mindly)**<br>
+The weather of a team, never of one person. Enforced in code, not in a policy.<br>
 <sub>React · TypeScript · AWS Lambda · DynamoDB · Bedrock</sub>
 
-**[Supply Chain Optimization](https://github.com/e-1305/Supply-Chain-Optimization)**
-A thousand simulated years to put a price on one point of service.
+**[Supply Chain Optimization](https://github.com/e-1305/Supply-Chain-Optimization)**<br>
+A thousand simulated years to put a price on one point of service.<br>
 <sub>Prophet · statsmodels · NumPy · Monte Carlo</sub>
 
-**[Customer Segmentation](https://github.com/e-1305/Customer-Segmentation-System)**
-4,338 customers. 29% of them carry 70% of the revenue.
+**[Customer Segmentation](https://github.com/e-1305/Customer-Segmentation-System)**<br>
+4,338 customers. 29% of them carry 70% of the revenue.<br>
 <sub>pandas · seaborn · RFM</sub>
 
 <br>
@@ -47,8 +47,8 @@ A thousand simulated years to put a price on one point of service.
 
 ### how I move
 
-Read the water before paddling out.
-Commit once the wave is picked.
+Read the water before paddling out.<br>
+Commit once the wave is picked.<br>
 Wipe out. Paddle back.
 
 <br>
