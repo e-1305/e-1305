@@ -1,61 +1,54 @@
-<img src="./header.svg" width="100%" alt="Amine Ben Elmahdi">
+<p><img src="./assets/banner.svg" width="100%" alt="Amine Ben Elmahdi"></p>
+
+Product manager and computer scientist. Moroccan, building in Paris.<br>
+I make small, sharp tools that fix one real problem, and I only ship what I'd sign.
+
+<sub>Above: 248 security alerts from 20 popular open-source projects. Three were worth fixing first. <a href="https://github.com/e-1305/Crypt/blob/main/docs/census/RESULTS.md">The census</a>.</sub>
 
 <br>
 
-Moroccan. Computer scientist. Building in Paris.
+## Hackathons
 
-Product at a bank by day, information systems at the Sorbonne by season.<br>
-The rest of the time, this: small, sharp things that fix one real problem.<br>
-I only ship what I'd sign.
+<p>
+  <a href="https://github.com/e-1305/mandate"><img src="./assets/mandate.svg" width="32%" alt="MANDATE"></a>
+  <a href="https://github.com/e-1305/Crypt"><img src="./assets/crypt.svg" width="32%" alt="CRYPT"></a>
+  <a href="https://github.com/e-1305/mindly"><img src="./assets/mindly.svg" width="32%" alt="mindly"></a>
+</p>
+
+### [MANDATE](https://github.com/e-1305/mandate)
+
+Strategy changes; the tickets don't. MANDATE checks Jira work, and what AI agents try to do to it, against a charter your team writes in Confluence. Each agent action gets one of three answers: allow, ask a human, or block.
+
+<sub>Atlassian Codegeist 2026. JavaScript, Forge, Rovo agents.</sub>
+
+### [CRYPT](https://github.com/e-1305/Crypt)
+
+Most dependency alerts are noise, and most dependencies have no owner. CRYPT keeps the few that matter, finds who should fix them and opens one pull request. A person merges it. It is also a playable horror game.
+
+<sub>Kiroween 2026, Frankenstein track. TypeScript, Node, Z-machine, Kiro. <a href="https://e-1305.github.io/Crypt/">Live demo</a>, <a href="https://youtu.be/_hVc_cUYxSc">video</a>, <a href="https://www.npmjs.com/package/@e-1305/crypt">npm</a>.</sub>
+
+### [mindly](https://github.com/e-1305/mindly)
+
+Four questions, thirty seconds a day. It shows how a team is really doing before anyone has to say it.
+
+<sub>Hackathon MVP, 2026. React, TypeScript, AWS Lambda, DynamoDB, Bedrock.</sub>
 
 <br>
 
-### built
-
-**[CRYPT](https://github.com/e-1305/Crypt)**<br>
-95% of dependency alerts are noise. This keeps the ones that bite, opens one fix, and waits for a human to merge.<br>
-<sub>TypeScript · Node · Z-machine · Kiro · GitHub Actions · [live](https://e-1305.github.io/Crypt/) · [npm](https://www.npmjs.com/package/@e-1305/crypt)</sub>
+## Data and AI
 
 **[Moroccan Legal Assistant](https://github.com/e-1305/moroccan-legal-assistant)**<br>
-An answer from the law, with the page it came from. Or no answer at all.<br>
-<sub>Python · LangChain · Chroma · Streamlit</sub>
-
-**[mindly](https://github.com/e-1305/mindly)**<br>
-Four questions, thirty seconds. How a team is really doing, before it shows.<br>
-<sub>React · TypeScript · AWS Lambda · DynamoDB · Bedrock</sub>
+Ask Moroccan law a question and get an answer drawn from the documents you give it.<br>
+<sub>Python, LangChain, Chroma, Streamlit</sub>
 
 **[Supply Chain Optimization](https://github.com/e-1305/Supply-Chain-Optimization)**<br>
-A thousand simulated years to put a price on one point of service.<br>
-<sub>Prophet · statsmodels · NumPy · Monte Carlo</sub>
+What a higher service level really costs, tested over a thousand simulated years.<br>
+<sub>Prophet, statsmodels, NumPy, Monte Carlo</sub>
 
 **[Customer Segmentation](https://github.com/e-1305/Customer-Segmentation-System)**<br>
 4,338 customers. 29% of them carry 70% of the revenue.<br>
-<sub>pandas · seaborn · RFM</sub>
+<sub>pandas, seaborn, RFM</sub>
 
 <br>
 
-### in the water
-
-```
-2026.10   something for a deadline most people haven't seen coming.
-          surfacing in january.
-2026.11   a memory for the prompts that actually worked.
-2026.12   go far. find your people.
-```
-
-<br>
-
-### how I move
-
-Read the water before paddling out.<br>
-Commit once the wave is picked.<br>
-Wipe out. Paddle back.
-
-<br>
-
-<p>
-  <a href="https://www.linkedin.com/in/e1305/"><img src="https://img.shields.io/badge/linkedin-e1305-0B1A33?style=flat-square&labelColor=05070F&logo=linkedin&logoColor=7FD3E6" alt="LinkedIn"></a>
-  <a href="https://www.npmjs.com/package/@e-1305/crypt"><img src="https://img.shields.io/badge/npm-%40e--1305-0B1A33?style=flat-square&labelColor=05070F&logo=npm&logoColor=7FD3E6" alt="npm"></a>
-</p>
-
-<sub>34.0° N → 48.8° N</sub>
+[LinkedIn](https://www.linkedin.com/in/e1305/) &nbsp;&nbsp; [npm](https://www.npmjs.com/package/@e-1305/crypt) &nbsp;&nbsp; [dev.to](https://dev.to/e1305/nobody-owns-the-monster-building-crypt-with-kiro-9p6)
