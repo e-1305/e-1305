@@ -38,7 +38,7 @@ Four questions, thirty seconds a day. It shows how a team is really doing before
 ## Data and AI
 
 **[Moroccan Legal Assistant](https://github.com/e-1305/moroccan-legal-assistant)**<br>
-Ask Moroccan law a question and get an answer drawn from the documents you give it.<br>
+Built to answer from the law, with the page it came from, and to say so when the texts don't.<br>
 <sub>Python, LangChain, Chroma, Streamlit</sub>
 
 **[Supply Chain Optimization](https://github.com/e-1305/Supply-Chain-Optimization)**<br>
@@ -46,7 +46,7 @@ A thousand simulated years per scenario. The highest service level turned out to
 <sub>Prophet, statsmodels, NumPy, Monte Carlo</sub>
 
 **[Customer Segmentation](https://github.com/e-1305/Customer-Segmentation-System)**<br>
-4,338 customers. 29% of them carry 71% of the revenue.<br>
+4,338 customers. 29% of them carry 70.5% of the revenue.<br>
 <sub>pandas, seaborn, RFM</sub>
 
 <br>
