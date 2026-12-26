@@ -42,7 +42,7 @@ Ask Moroccan law a question and get an answer drawn from the documents you give 
 <sub>Python, LangChain, Chroma, Streamlit</sub>
 
 **[Supply Chain Optimization](https://github.com/e-1305/Supply-Chain-Optimization)**<br>
-What a higher service level really costs, tested over a thousand simulated years.<br>
+A thousand simulated years per scenario. The highest service level turned out to be the cheapest.<br>
 <sub>Prophet, statsmodels, NumPy, Monte Carlo</sub>
 
 **[Customer Segmentation](https://github.com/e-1305/Customer-Segmentation-System)**<br>
