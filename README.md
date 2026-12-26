@@ -46,7 +46,7 @@ What a higher service level really costs, tested over a thousand simulated years
 <sub>Prophet, statsmodels, NumPy, Monte Carlo</sub>
 
 **[Customer Segmentation](https://github.com/e-1305/Customer-Segmentation-System)**<br>
-4,338 customers. 29% of them carry 70% of the revenue.<br>
+4,338 customers. 29% of them carry 71% of the revenue.<br>
 <sub>pandas, seaborn, RFM</sub>
 
 <br>
